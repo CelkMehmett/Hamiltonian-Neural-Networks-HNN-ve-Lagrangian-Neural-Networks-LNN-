@@ -49,6 +49,49 @@ results = framework.run_benchmark(data, save_path='results/')
 framework.visualize_results(results)
 ```
 
+![Performance heatmap](advanced_results/performance_heatmap.png)
+
+---
+
+## Hamiltonian & Lagrangian Neural Networks — Financial applications
+
+Short: This repository compares Hamiltonian Neural Networks (HNN) and Lagrangian Neural Networks (LNN) with classical sequential models (LSTM, GRU, Transformer, Neural SDE) on financial time-series tasks and provides reproducible experiment code and results.
+
+## Quick start (EN)
+
+1. Use Python 3.8+.
+1. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+1. Run the demo:
+
+```bash
+python run_demo.py
+```
+
+1. Run a benchmark using `benchmark_framework` (example above).
+
+## Representative figures
+
+Performance heatmap (aggregate):
+
+![Performance heatmap](advanced_results/performance_heatmap.png)
+
+Risk-return scatter (sample):
+
+![Risk return scatter](advanced_results/risk_return_scatter.png)
+
+Per-ticker example (AAPL predictions):
+
+![AAPL predictions](advanced_results/AAPL_predictions.png)
+
+HNN vs LSTM demo snapshot:
+
+![HNN vs LSTM demo](hnn_vs_lstm_demo.png)
+
 ## Temel Bulgular (özet)
 
 - HNN ve LNN, enerji koruma özellikleri sayesinde bazı mean-reverting ve fizik kaynaklı süreçlerde istikrarlı sonuçlar gösterir.
