@@ -50,6 +50,9 @@ framework.visualize_results(results)
 ```
 
 ![Performance heatmap](advanced_results/performance_heatmap.png)
+**TR:** Performans ısı haritası — farklı modeller ve senaryolar arasındaki göreli başarıları gösterir.
+
+**EN:** Performance heatmap — relative model performance across scenarios.
 
 ---
 
@@ -83,14 +86,23 @@ Performance heatmap (aggregate):
 Risk-return scatter (sample):
 
 ![Risk return scatter](advanced_results/risk_return_scatter.png)
+**TR:** Risk-getiri dağılımı — modellerin risk ve getiri ölçütlerindeki dağılımını gösterir.
+
+**EN:** Risk-return scatter — distribution of models in risk vs. return space.
 
 Per-ticker example (AAPL predictions):
 
 ![AAPL predictions](advanced_results/AAPL_predictions.png)
+**TR:** AAPL için tahmin örneği — gerçek ve model tahminlerinin karşılaştırması.
+
+**EN:** Example predictions for AAPL — comparison of true vs. predicted trajectories.
 
 HNN vs LSTM demo snapshot:
 
 ![HNN vs LSTM demo](hnn_vs_lstm_demo.png)
+**TR:** HNN vs LSTM demo görüntüsü — örnek eğitim/öngörü karşılaştırması.
+
+**EN:** HNN vs LSTM demo snapshot — example training/prediction comparison.
 
 ## Temel Bulgular (özet)
 
