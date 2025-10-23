@@ -1,0 +1,7 @@
+Scenario,LSTM,Transformer
+bull_market_only,135.9217,136.0027
+crisis_and_recovery,142.7217,142.4626
+full_regime_switching,136.3563,135.9054
+high_volatility,138.3877,139.0998
+mean_reverting_assets,136.1592,136.233
+Average,137.90931999999998,137.94070000000002

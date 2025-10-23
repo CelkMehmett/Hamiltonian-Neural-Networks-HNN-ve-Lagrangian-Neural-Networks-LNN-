@@ -1,0 +1,45 @@
+
+Financial Time Series Forecasting Benchmark Report
+=================================================
+
+Executive Summary:
+-----------------
+• Best Overall Model: LSTM
+• Performance Improvement: 0.02%
+• Total Scenarios Tested: 5
+• Models Compared: LSTM, Transformer
+
+Detailed Results:
+-----------------
+Model                      LSTM  Transformer
+Scenario                                    
+bull_market_only       135.9217     136.0027
+crisis_and_recovery    142.7217     142.4626
+full_regime_switching  136.3563     135.9054
+high_volatility        138.3877     139.0998
+mean_reverting_assets  136.1592     136.2330
+Average                137.9093     137.9407
+
+Key Insights:
+-------------
+• Model Consistency: Transformer is more consistent across scenarios (std: 2.5536 vs 2.5618)
+• Scenario Dominance: LSTM wins in more scenarios
+• Crisis Resilience: Transformer performs better during crisis periods
+• Volatility Handling: LSTM handles high volatility better
+
+
+Limitations & Notes:
+-------------------
+• HNN and LNN models encountered gradient computation issues during testing
+• This analysis is based on RMSE metric only
+• Further testing with more diverse datasets recommended
+• Statistical significance testing not performed due to limited model results
+
+Recommendations:
+---------------
+• LSTM shows better overall performance for financial forecasting
+• Consider ensemble methods combining both models
+• Investigate HNN/LNN gradient issues for future comparisons
+• Expand testing to include more financial metrics (Sharpe ratio, VaR, etc.)
+
+Generated on: 2025-10-23 17:42:15

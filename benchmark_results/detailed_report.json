@@ -1,0 +1,32 @@
+{
+  "summary": {
+    "best_model": "LSTM",
+    "best_rmse": 137.90933511809902,
+    "total_scenarios": 5,
+    "models_tested": 2
+  },
+  "statistical_analysis": {
+    "rankings": {
+      "LSTM": {
+        "mean_rmse": 137.90933511809902,
+        "std_rmse": 2.5617480182216763,
+        "mean_mae": 137.72396545410157,
+        "mean_r2": 0.04825602372538902,
+        "rank_rmse": 1,
+        "consistency": 0.28076101815290233
+      },
+      "Transformer": {
+        "mean_rmse": 137.94068571281767,
+        "std_rmse": 2.5536505884049068,
+        "mean_mae": 137.75673828125,
+        "mean_r2": 0.05956638838494688,
+        "rank_rmse": 2,
+        "consistency": 0.2814007666546813
+      }
+    },
+    "statistical_tests": {
+      "LSTM_vs_Transformer": {
+        "t_statistic": -0.15828644589222493,
+        "p_value": 0.881900774154828,
+        "cohen_d": -0.07914322294611247,
+        "significant": 

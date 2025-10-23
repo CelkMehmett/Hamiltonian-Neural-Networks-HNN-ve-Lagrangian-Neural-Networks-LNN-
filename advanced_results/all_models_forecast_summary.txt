@@ -1,0 +1,12 @@
+AAPL All Models Forecast Summary
+Generated: 2025-10-23 18:45:01
+Training epochs: 10
+Sequence length: 60
+==================================================
+HNN: RMSE = 24.177162
+LSTM: RMSE = 28.168009
+LNN: RMSE = 40.133717
+GRU: RMSE = 45.679054
+
+==================================================
+Best performing model: HNN (RMSE: 24.177162)

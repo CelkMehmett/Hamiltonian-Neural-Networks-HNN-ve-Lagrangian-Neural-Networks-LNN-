@@ -1,0 +1,98 @@
+[
+  {
+    "symbol": "AAPL",
+    "trial": 0,
+    "hidden": 32,
+    "lr": 0.001,
+    "depth": 3,
+    "val_loss": 0.017715780064463615
+  },
+  {
+    "symbol": "AAPL",
+    "trial": 1,
+    "hidden": 64,
+    "lr": 0.0005,
+    "depth": 2,
+    "val_loss": 0.2065330296754837
+  },
+  {
+    "symbol": "AAPL",
+    "trial": 2,
+    "hidden": 128,
+    "lr": 0.0005,
+    "depth": 2,
+    "val_loss": 0.08591973036527634
+  },
+  {
+    "symbol": "AAPL",
+    "trial": 3,
+    "hidden": 128,
+    "lr": 0.001,
+    "depth": 2,
+    "val_loss": 0.1602441370487213
+  },
+  {
+    "symbol": "AAPL",
+    "trial": 4,
+    "hidden": 64,
+    "lr": 0.0001,
+    "depth": 2,
+    "val_loss": 0.05046398192644119
+  },
+  {
+    "symbol": "AAPL",
+    "trial": 5,
+    "hidden": 64,
+    "lr": 0.001,
+    "depth": 3,
+    "val_loss": 0.23877425491809845
+  },
+  {
+    "symbol": "XOM",
+    "trial": 0,
+    "hidden": 32,
+    "lr": 0.0005,
+    "depth": 3,
+    "val_loss": 0.1977349817752838
+  },
+  {
+    "symbol": "XOM",
+    "trial": 1,
+    "hidden": 64,
+    "lr": 0.0001,
+    "depth": 3,
+    "val_loss": 0.18997979164123535
+  },
+  {
+    "symbol": "XOM",
+    "trial": 2,
+    "hidden": 32,
+    "lr": 0.0001,
+    "depth": 2,
+    "val_loss": 0.20700788497924805
+  },
+  {
+    "symbol": "XOM",
+    "trial": 3,
+    "hidden": 32,
+    "lr": 0.0001,
+    "depth": 2,
+    "val_loss": 0.36917510628700256
+  },
+  {
+    "symbol": "XOM",
+    "trial": 4,
+    "hidden": 64,
+    "lr": 0.0005,
+    "depth": 3,
+    "val_loss": 0.2928406596183777
+  },
+  {
+    "symbol": "XOM",
+    "trial": 5,
+    "hidden": 64,
+    "lr": 0.0001,
+    "depth": 1,
+    "val_loss": 0.267292320728302
+  }
+]

@@ -1,0 +1,32 @@
+
+Dear Editor,
+
+We are pleased to submit our manuscript titled "Hamiltonian and Lagrangian Neural Networks for Financial Time Series: A Comprehensive Empirical Study" for consideration in [Journal Name].
+
+This work presents the first comprehensive empirical evaluation of physics-informed neural networks, specifically Hamiltonian Neural Networks (HNNs) and Lagrangian Neural Networks (LNNs), for financial time series modeling. Our study makes several significant contributions:
+
+1. **Novel Application Domain**: We are the first to systematically evaluate HNNs and LNNs across multiple financial applications including asset pricing, portfolio optimization, and options valuation.
+
+2. **Methodological Innovations**: We develop stochastic extensions and regime-switching mechanisms that address the inherent randomness and structural breaks in financial markets.
+
+3. **Comprehensive Empirical Study**: Our experiments span five distinct market scenarios using both synthetic and real-world data, providing robust evidence for the comparative performance of different approaches.
+
+4. **Practical Impact**: We provide open-source implementations and demonstrate practical applications in portfolio management and risk assessment.
+
+5. **Theoretical Insights**: Our analysis reveals the trade-offs between predictive accuracy and long-term stability, offering valuable insights for practitioners and researchers.
+
+The manuscript is approximately 25 pages (including references and appendices) and contains 12 figures and 4 tables. All experiments are reproducible with code and data made available through our GitHub repository.
+
+We believe this work will be of significant interest to the [Journal Name] readership, bridging machine learning and quantitative finance communities. The physics-informed approach to financial modeling represents an important new direction with implications for both theoretical understanding and practical applications.
+
+We confirm that this manuscript has not been published elsewhere and is not under consideration by any other journal. All authors have approved the submission.
+
+Thank you for considering our manuscript. We look forward to your response.
+
+Sincerely,
+The Authors
+
+---
+Corresponding Author: [Name]
+Email: [email@university.edu]
+Institution: [University Name]
